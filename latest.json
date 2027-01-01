@@ -1,8 +1,8 @@
 {
-  "version": "1.0.15",
-  "zip": "https://raw.githubusercontent.com/schwarzandweiss/blc-text-assistant-updates/main/paket/blc-update-1.0.15.zip",
-  "sha256_url": "https://raw.githubusercontent.com/schwarzandweiss/blc-text-assistant-updates/main/paket/blc-update-1.0.15.zip.sha256",
-  "sha256": "aef387598721d284c3dd41b834c8e2934b9cd0aa140e3a132e1b049892cc5c06",
+  "version": "1.0.16",
+  "zip": "https://raw.githubusercontent.com/schwarzandweiss/blc-text-assistant-updates/main/paket/blc-update-1.0.16.zip",
+  "sha256_url": "https://raw.githubusercontent.com/schwarzandweiss/blc-text-assistant-updates/main/paket/blc-update-1.0.16.zip.sha256",
+  "sha256": "105e9ad27c6dc0d7c01daf7a8f642b04a1e646fa9cf4fae88205aaf80df5bfd2",
   "tam_kurulum": false,
   "sayfa": "https://github.com/schwarzandweiss/blc-text-assistant-updates"
 }
